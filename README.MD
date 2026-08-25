@@ -38,9 +38,6 @@ Web Developer with 4+ years of experience, currently studying Cybersecurity. Pas
   <a href="https://github.com/olucasklein" target="_blank">
     <img src="https://img.shields.io/badge/-GitHub-747474?style=flat&logo=Github&logoColor=white" />
   </a>
-  <a href="https://www.lucaskleindev.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=vercel&logoColor=white" />
-  </a>
   <img src="https://komarev.com/ghpvc/?username=olucasklein&label=Profile%20views&color=0e75b6&style=flat" alt="olucasklein" />
 </p>
 
